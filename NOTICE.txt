@@ -1,0 +1,11 @@
+Unofficial, AI-assisted NeoForge adaptation of Don't Melt My Snowy Builds!.
+Original project: GauntRecluse (MildestToucan) Copyright (c) 2025, MIT.
+Exact upstream source: https://github.com/MildestToucan/Dont-Melt-My-Snowy-Builds/tree/cce2ba218ec969188cc90358f589d3c0992afcab
+Original release: https://modrinth.com/mod/dmmsb/version/8sg9wMjx
+License is the exact upstream MIT text. Original artwork and optional config
+code/dependencies (including Kaleido and McQoy) are not distributed.
+The NeoForge TOML is separate from the Fabric settings; no old files imported.
+Only native vanilla snow layers and regular ice block-light random-tick melt
+gates are involved. Native support, positioning, strict threshold, ice
+opacity and melt result are unchanged. Frosted/packed/blue ice, solid snow
+and third-party subclasses are not modified.

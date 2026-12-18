@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.hariporter.nomelt.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SnowMeltMixin",
+    "IceMeltMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="nomeltsnowybuilds"
+version="1.0.0-alpha.1"
+displayName="Don't Melt My Snowy Builds! (Unofficial NeoForge Port)"
+authors="GauntRecluse (original), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://modrinth.com/mod/dmmsb/version/8sg9wMjx"
+description="Protect regular snow layers from artificial light melting; similarly control ordinary ice with its separate setting. This is a focused, unofficial NeoForge port."
+[[dependencies.nomeltsnowybuilds]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.nomeltsnowybuilds]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="no-melt-snowy-builds.mixins.json"
